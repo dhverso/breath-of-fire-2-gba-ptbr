@@ -55,7 +55,7 @@ têm outro nome aqui:
 | Deathevn | Mortevan |
 | Barubary | Barbaroi |
 
-No menu, o nome dos personagens tem só 4 letras. Por isso Rinpu e Tapeta aparecem como Rin e Tapê.
+O jogo guarda só 4 letras para o nome dos personagens do grupo. Por isso Rinpu e Tapeta aparecem como Rin e Tapê.
 
 - **Os nomes combinam com o resto da série:** Ryu, Nina e Deis são os mesmos dos outros Breath of Fire.
 - **Falas por inteiro:** muitas conversas dizem mais do que diziam em inglês, porque a tradução veio do original.
