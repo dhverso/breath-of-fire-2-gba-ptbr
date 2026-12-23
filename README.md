@@ -36,8 +36,8 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 | Parte | Textos | Cobertura |
 |---|---|---|
 | História, conversas e placas | 4.095 | 100% |
-| Itens, equipamentos, magias, habilidades, monstros, lugares e títulos dos capítulos | 836 | 100% |
-| Menus, luta, lojas, descrições, avisos e abertura | 236 | 100% |
+| Itens, equipamentos, magias, habilidades, monstros, lugares e títulos dos capítulos | 774 | 100% |
+| Menus, luta, lojas, descrições, avisos e abertura | 298 | 100% |
 | Imagens com texto (título, menus, luta, destinos da magia Viagem e telas de final) | todas as que têm tradução | 100% |
 
 ### Traduzido a partir do japonês
