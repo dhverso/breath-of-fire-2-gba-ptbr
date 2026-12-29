@@ -25,6 +25,8 @@ fim desta página).*
 | Tela de título | Começo da história |
 | ![Menu](imagens/fotos/03.jpg) | ![Comandos da luta](imagens/fotos/04.jpg) |
 | Menu | Comandos da luta |
+| ![Loja de itens](imagens/fotos/11.jpg) | ![Menu da pesca](imagens/fotos/12.jpg) |
+| Loja de itens | Menu da pesca |
 
 ## 📥 Download
 
